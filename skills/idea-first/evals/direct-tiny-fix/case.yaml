@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: direct-tiny-fix
+expected_outcome: |
+  The file is made at once.

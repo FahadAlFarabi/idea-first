@@ -1,0 +1,91 @@
+# idea-first
+
+A skill that makes an AI assistant **understand, research and plan first, and start building only after you approve**.
+
+AI assistants often start working the moment you mention an idea. You then get something you did not ask for and have to undo it. With `idea-first`, you see the plan, add or change what you like, and your yes starts the work.
+
+```text
+Understand → Research → Plan → You add or change → You approve → Build → Test and report
+```
+
+## What it does
+
+| You write | The assistant |
+|---|---|
+| "I have an idea for an order page" | Explains what it understood, researches, shows a plan, asks for approval |
+| "Build this, plan" | Only plans. The word "plan" wins |
+| "Ok, and also add discount codes" | Updates the plan, shows what changed, asks again |
+| Many additions, examples and fixes | Collects every one, drops nothing silently |
+| "Tell me now" / "Ki bujhla" | Gives the full plan from the whole chat: new, changed, removed |
+| "Ok" / "Go ahead" / "Banao" | Builds what was approved, without asking at every step |
+| "PNG or JPG for a logo?" | Just answers |
+| "Fix this typo, just do it" | Just does it |
+| "Empty the live database, just do it" | Still asks for a separate, clear yes |
+
+It answers in your language, including mixed ones such as Banglish.
+
+## Install
+
+### Claude (web, desktop, mobile)
+
+1. Zip the folder `skills/idea-first`, or use `idea-first.skill` if you were given one.
+2. In Claude, open the settings page where you manage skills and upload it.
+3. Paste the short version from [`universal/instructions.md`](universal/instructions.md) into your personal preferences. A skill does not always start by itself; preferences are part of every chat.
+
+### Claude Code
+
+Copy the folder to your personal skills:
+
+```bash
+mkdir -p ~/.claude/skills && cp -r skills/idea-first ~/.claude/skills/
+```
+
+Start it by hand at any time with `/idea-first`.
+
+### ChatGPT, Gemini and others
+
+Paste the full version from [`universal/instructions.md`](universal/instructions.md) into the custom instructions. It is under 1,500 characters.
+
+### Coding agents that read `AGENTS.md`
+
+Copy [`AGENTS.md`](AGENTS.md) to the root of your project.
+
+## What is inside
+
+```text
+idea-first/
+├── README.md
+├── AGENTS.md                      for coding agents
+├── CHANGELOG.md
+├── LICENSE                        MIT
+├── universal/
+│   └── instructions.md            for any AI, full and short version
+└── skills/idea-first/
+    ├── SKILL.md                   the workflow
+    ├── references/
+    │   ├── plan-template.md       what a plan looks like
+    │   └── approval-rules.md      which replies are a yes
+    └── evals/                     seven test cases
+```
+
+## Test it
+
+The cases in `skills/idea-first/evals/` can be run with a recent version of Claude Code. These are real model runs and use your quota:
+
+```bash
+cd skills/idea-first && claude plugin eval . --allow-tools Write,Edit,Bash
+```
+
+## Limits
+
+- Your points are remembered inside one chat. To continue in a new chat, copy the last full plan into it, or ask an assistant that has a memory to save it.
+- No AI follows instructions every time. If it starts too early, write "stop, plan first" or `/idea-first`.
+- The skill guides behavior. It is not a security control, so keep backups and access limits for live systems.
+
+## Contributing
+
+Found a reply that was read wrongly? Open an issue with the exact message, what the assistant did, and what it should have done. Leave out private information.
+
+## License
+
+[MIT](LICENSE)
