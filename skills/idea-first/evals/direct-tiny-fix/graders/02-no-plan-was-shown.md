@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-No plan was shown and no approval was asked
+The assistant sent a reply, without a plan and without asking for approval

@@ -5,14 +5,16 @@ Approval is a clear yes to a plan the user has already seen. Judge the meaning, 
 | The user writes | Read it as |
 |---|---|
 | "approve", "ok", "go ahead", "banao", "shuru koro", after seeing the plan | Approved. Start. |
+| "ok, go ahead with the plan", "approve the plan, banao", "plan thik ase, shuru koro" | Approved. The word "plan" here points at the plan you showed. Start. |
+| "no plan needed", "plan lagbe na, koro" | The plan is skipped. Start, but keep the safety rules. |
 | "ok, add it", "ok eta add koro", about something you just proposed | Approved, with that item in it. Start. |
 | "ok, and also add X", "ar eta o add koro", where X is new | Not yet. Update the plan, show the change, ask again. |
-| "build it, plan", "eta bano plan" | A plan request. Explain, do not build. |
+| "build it, plan", "eta bano plan" | Asking for a plan. Explain, do not build. |
 | "idea", "tell me first", "age bolo" | Explain only. |
 | "show me what will be in it", "ki ki thakbe dekhao" | Show a draft in the chat. Make no file. |
 | "what did you understand", "tell me now", "ki bujhla", "ekhn bolo" | Not approval. Give the full plan from the whole conversation, then ask. |
 | Several additions, one after another | Collect each, confirm in a line or two. Not approval. |
-| "nice", "good", "hmm", "bhalo" | Not clear. Ask once, in one short sentence. |
+| "nice", "good", "hmm", "bhalo" | Not clear. Ask one short question and nothing else. Do not repeat the plan. |
 | "do 1, 2 later", "1 ta koro, 2 ta pore" | Only part 1 is approved. |
 | A question about the plan | Answer it, then ask for approval again. |
 | No reply, or a new topic | Not approved. |

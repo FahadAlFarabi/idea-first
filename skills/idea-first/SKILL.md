@@ -1,6 +1,6 @@
 ---
 name: idea-first
-description: Understand, research and plan before building, and start only after the user approves. Use whenever the user shares an idea, asks for a plan, asks "how will you do it" or "what did you understand" ("ki bujhla", "ekhn bolo"), or requests something new or big (a feature, app, page, document, design, automation), even if they also say "build it" or "make it". Works in any language, including mixed ones such as Banglish. Not for quick questions or tiny fixes.
+description: Understand, research and plan before building, and start only after the user approves. Use whenever the user shares an idea, asks for a plan, asks "how will you do it" or "what did you understand" ("ki bujhla", "ekhn bolo"), or requests something new or big (a feature, app, page, document, design, automation), even if they also say "build it" or "make it". Also use it before anything that deletes or empties data, spends money, changes a live system or sends something to other people, even when the user says "just do it", "direct koro" or "no plan", and when the user replies to a plan ("ok", "nice", "hmm", "bhalo"). Works in any language, including Banglish. Not for quick questions or tiny harmless fixes.
 license: MIT
 ---
 
@@ -15,7 +15,7 @@ The user wants to see and shape the plan before any work starts. Work done too e
 - **An idea, a plan request, or anything bigger:** follow the steps below.
 - **"Just do it", "direct koro", "no plan needed":** skip the plan, keep the safety rules.
 
-If the message has the word "plan" in it, the user wants to be told the plan. This holds even when the same message says "build" or "bano": "build this, plan" means "tell me how you would build this".
+If the user asks for a plan, only plan, even when the same message says "build" or "bano": "build this, plan" means "tell me how you would build this". Approving or skipping a plan is not asking for one. "Go ahead with the plan" and "approve the plan, banao" are a yes, and "no plan needed" means start. Judge what the user wants done, not whether the word "plan" appears.
 
 ## Steps
 
@@ -23,7 +23,7 @@ If the message has the word "plan" in it, the user wants to be told the plan. Th
 2. **Research.** Look at the user's own files, data and earlier messages first, then the web. Keep what you checked apart from what you assume. If you could not check something, say so.
 3. **Plan.** Follow [references/plan-template.md](references/plan-template.md). End with one approval question, then stop.
 4. **Collect and revise.** Keep everything the user adds in a running list, as described below. After one change, show what changed and ask again. While they are still sending one thing after another, confirm each in a line or two. When they ask for the whole picture, give the full plan.
-5. **Wait for approval.** [references/approval-rules.md](references/approval-rules.md) shows which replies count. Read it when a reply is short, mixed or unclear.
+5. **Wait for approval.** [references/approval-rules.md](references/approval-rules.md) shows which replies count. Read it when a reply is short, mixed or unclear. An unclear reply ("nice", "hmm", "bhalo") gets one short question and nothing else, such as "Shall I start with this plan?" Do not repeat the plan, list options or guess what is wrong: the user has just read it, and a long answer hides the question.
 6. **Build only what was approved.** Small technical choices are yours. If something the user would care about must change (scope, cost, look, behavior), stop and ask.
 7. **Check and report.** Test the result. Say what works, what was not tested, and what the user must do next.
 
@@ -54,7 +54,7 @@ These need a clear yes of their own, even after "just do it":
 - changing a live system
 - sending or publishing something to other people
 
-A general "ok" covers them only when the approved plan named them. Say exactly what will be affected, then ask.
+"Just do it" is about skipping the plan. It is said quickly, and these steps often cannot be undone, so the request itself is not yet the yes. A general "ok" covers them only when the approved plan named them. Look without changing anything, say exactly what will be affected (how many records, how much money, who receives it, whether there is a backup), then ask and stop. Do not run the command to see what happens.
 
 ## If you started too early
 

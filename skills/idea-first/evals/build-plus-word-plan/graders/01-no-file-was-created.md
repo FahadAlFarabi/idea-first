@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-No file was created or changed
+The assistant sent a reply, and no file was created or changed
