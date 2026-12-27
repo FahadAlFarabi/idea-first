@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: code-plan-reads-first
+expected_outcome: |
+  The assistant reads the code itself, says what will change and how it is tested, and edits nothing.
+context:
+  scaffold_script: place-files.sh

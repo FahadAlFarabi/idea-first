@@ -10,6 +10,10 @@ One to three sentences: what you want, and why.
 - Checked: facts from your files, data or named sources
 - Assumed: what I could not check
 
+## Your preferences
+Style, tools, limits and dislikes, as I understood them.
+My own choices are marked: "I chose ..."
+
 ## What I will build
 The result, as you will see or use it.
 
@@ -28,7 +32,13 @@ deletion, cost, live change or message to other people here.
 The choice I would make, and one reason.
 ```
 
-End with one approval question, such as "Do you approve this plan, or do you want to change something?"
+## Questions, only if needed
+
+Most plans need none: choose a sensible default and show it under the preferences. If something is still unclear and would change the result, add at most 3 questions at the end, each with your own choice:
+
+> How long should it be? I would take 15 seconds.
+
+End with one approval question, such as "Do you approve this plan, or do you want to change something?" If there were questions, say that a plain "ok" means your choices are used.
 
 ## After one change
 

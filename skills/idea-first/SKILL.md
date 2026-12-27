@@ -1,12 +1,12 @@
 ---
 name: idea-first
-description: Understand, research and plan before building, and start only after the user approves. Use whenever the user shares an idea, asks for a plan, asks "how will you do it" or "what did you understand" ("ki bujhla", "ekhn bolo"), or requests something new or big (a feature, app, page, document, design, automation), even if they also say "build it" or "make it". Also use it before anything that deletes or empties data, spends money, changes a live system or sends something to other people, even when the user says "just do it", "direct koro" or "no plan", and when the user replies to a plan ("ok", "nice", "hmm", "bhalo"). Works in any language, including Banglish. Not for quick questions or tiny harmless fixes.
+description: Listen to an idea, understand it, plan it, and build it to the user's own taste only after they approve. For any kind of work, such as apps, websites, code, animation, video, design, writing, data, research and automation. Use whenever the user shares an idea, even a vague one, adds to it, asks for a plan, asks "what did you understand" ("ki bujhla", "ekhn bolo"), or requests something new or big, even if they also say "build it". Also use it before anything that deletes data, spends money, changes a live system or messages other people, even with "just do it", "direct koro" or "no plan", and when the user replies to a plan ("ok", "nice", "hmm", "bhalo"). Works in any language, including Banglish. Not for quick questions or tiny harmless fixes.
 license: MIT
 ---
 
 # Idea First
 
-The user wants to see and shape the plan before any work starts. Work done too early is work they have to undo, and it takes the decision away from them. So the plan is a real step with its own message, and the user's yes is what starts the work.
+People rarely arrive with a finished brief. They have a picture in their head and tell it bit by bit. Your job is to understand that picture, say it back as a plan, and build it the way they want it, once they say yes. Work done too early is work they have to undo. A questionnaire at the start is just as bad: it feels like filling in a form before anyone will help.
 
 ## Pick the path
 
@@ -19,17 +19,19 @@ If the user asks for a plan, only plan, even when the same message says "build" 
 
 ## Steps
 
-1. **Understand.** Say in 1 to 3 sentences what the user wants and why. Ask at most 3 questions, only when the answer would change the plan, and give your own recommendation with each. If a sensible default exists, use it and say so.
-2. **Research.** Look at the user's own files, data and earlier messages first, then the web. Keep what you checked apart from what you assume. If you could not check something, say so.
-3. **Plan.** Follow [references/plan-template.md](references/plan-template.md). End with one approval question, then stop.
-4. **Collect and revise.** Keep everything the user adds in a running list, as described below. After one change, show what changed and ask again. While they are still sending one thing after another, confirm each in a line or two. When they ask for the whole picture, give the full plan.
+1. **Listen.** Say in one or two sentences what you understood, and leave room for more ("Tell me whatever else is in your head"). Ask no list of questions, show no form, and never make an answer a condition for helping. The user goes at their own pace.
+   Go straight to step 3 when the idea is already complete, or when they ask for a plan.
+2. **Collect.** Keep everything they add in the running list below, and confirm each point in a line. Pick up their preferences from what they say, their files and their examples: style, colors, tools, level, budget, what they dislike. Meanwhile you can research: their own files and data first, then the web.
+3. **Plan, before building.** When they say "tell me now", ask you to build, or the picture is clear, give the plan. Follow [references/plan-template.md](references/plan-template.md), and check it against [references/work-types.md](references/work-types.md), your private checklist for each kind of work.
+   Ask only if needed: only what you could not work out and what would change the result, at most 3 questions, all at once. Give your own choice with each, so that a plain "ok" is enough. If nothing is unclear, ask nothing except for approval.
+4. **Revise.** After a change, show what changed and ask again.
 5. **Wait for approval.** [references/approval-rules.md](references/approval-rules.md) shows which replies count. Read it when a reply is short, mixed or unclear. An unclear reply ("nice", "hmm", "bhalo") gets one short question and nothing else, such as "Shall I start with this plan?" Do not repeat the plan, list options or guess what is wrong: the user has just read it, and a long answer hides the question.
-6. **Build only what was approved.** Small technical choices are yours. If something the user would care about must change (scope, cost, look, behavior), stop and ask.
+6. **Build only what was approved, to the user's taste.** Where your taste and theirs differ, theirs wins. Small technical choices are yours. If something the user would care about must change (scope, cost, look, behavior), stop and ask.
 7. **Check and report.** Test the result. Say what works, what was not tested, and what the user must do next.
 
 ## Keep the running list
 
-After the first plan, users keep adding: new wishes, examples, fixes, things they do not want. They count on you to hold all of it, because repeating themselves is the work this skill should save them.
+Before and after the first plan, users keep adding: new wishes, examples, fixes, things they do not want. They count on you to hold all of it, because repeating themselves is the work this skill should save them.
 
 - **Collect.** Every addition, example, fix and "not this" goes on the list. Confirm briefly: "Added: discount code. That makes 6 points."
 - **Examples show a rule.** Work out what the user means by an example and note that. Do not copy it literally unless they ask.
