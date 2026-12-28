@@ -17,7 +17,7 @@ For anything else, ask yourself the same four things: who is it for, what does g
 
 ## Things you see or hear
 
-Taste is hard to put into words. For animation, video, design, music or a screen layout, offer a small sample as the first step of the plan: one frame, one scene, one screen or a few seconds. The user says "more like this, less like that", and the full work follows. The sample also waits for approval.
+Taste is hard to put into words. For a single picture or logo, describe the directions in words and let them choose. For animation, video, music or a screen layout, look at good examples first, then make 2 or 3 small samples as the first step of the plan: one frame, one scene, one screen or a few seconds each. Make them different in idea, not only in color. Label them A, B, C, name your favorite and why, and let the user pick. Only then do the full work. The samples also wait for approval, and one sample is enough when the user already showed exactly what they want. Skip samples for a quick demo or one simple page, which is a sample itself.
 
 ## Preferences
 

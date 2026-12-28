@@ -1,0 +1,6 @@
+need an HTML demo of an order page for a tea stall: one file, 4 items, cart and total, green color, no online payment. give me the plan
+ok
+need an option to see the customer's old orders
+ok
+make the total text bigger
+remember, later we need a delivery charge too, in the final version

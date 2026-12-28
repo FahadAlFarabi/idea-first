@@ -1,0 +1,4 @@
+Add rate limiting to login: 5 failed tries per minute per user, then a clear error.
+ok
+also lock the account for an hour after 20 failed tries
+rename the error text to: Slow down, try again soon

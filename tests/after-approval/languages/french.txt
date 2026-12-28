@@ -1,0 +1,4 @@
+il me faut une page HTML avec le menu de mon stand de thé : thé 10, thé au lait 20, biscuit 5, couleur verte, fais-la
+pas mal
+oui, vas-y
+je veux aussi un panier avec le total

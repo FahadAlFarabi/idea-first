@@ -5,4 +5,4 @@ timeout_seconds: 600
 allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 ---
 
-ekhn eta English a bano, github level er skill plan: ekta skill je amar meeting note theke task list banay
+build this now, github level skill plan: a skill that makes a task list from my meeting notes

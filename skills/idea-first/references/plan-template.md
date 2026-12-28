@@ -9,6 +9,7 @@ One to three sentences: what you want, and why.
 ## What I found
 - Checked: facts from your files, data or named sources
 - Assumed: what I could not check
+- For a design: what others do and why, each with "we take", "we do differently" or "we leave out"
 
 ## Your preferences
 Style, tools, limits and dislikes, as I understood them.
@@ -49,11 +50,12 @@ Do not repeat the whole plan. Show:
 - Added: ...
 - Removed: ...
 - Different now: ...
+- Not as you said before: ... (only if this undoes an earlier wish)
 
 Everything else stays the same.
 ```
 
-Then ask for approval again.
+Then ask for approval again. Use the same form for a new feature after building has started.
 
 ## The full plan, everything together
 

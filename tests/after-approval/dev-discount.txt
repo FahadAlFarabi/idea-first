@@ -1,0 +1,1 @@
+add discount code support to the cart, SAVE10 gives 10% off

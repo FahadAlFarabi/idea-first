@@ -1,0 +1,2 @@
+make a demo of the home screen of a credit book app for a small shop in Bangladesh, one HTML file index.html, phone size, text in Bangla
+ok

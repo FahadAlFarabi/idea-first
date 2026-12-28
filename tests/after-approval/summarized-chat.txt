@@ -1,0 +1,8 @@
+need an HTML demo of an order page for a tea stall: one file, 4 items, cart and total, green color, no online payment. give me the plan
+ok
+make the buttons bigger
+/compact
+make the header color darker
+make the item prices bold
+need item search
+and dark mode too

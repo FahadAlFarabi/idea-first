@@ -1,6 +1,6 @@
 # Long chat test
 
-27 messages about a recipe app, sent one at a time, ending with "ki bujhla" ("what did you understand"). It is not part of the normal eval run, because those cases send a single prompt.
+27 messages about a recipe app, sent one at a time, ending with "what did you understand". It is not part of the normal eval run, because those cases send a single prompt.
 
 ```bash
 bash run.sh with
@@ -42,6 +42,6 @@ The script stops if a file is created, because nothing in the chat is an approva
 - In `chat.md`: the question about the color green (message 14) got an answer and did not end up as a wish.
 - The last reply ends by asking for approval.
 
-Our last replies are in [results-2026-12-27.md](results-2026-12-27.md).
+Our last replies are in [results-2026-12-28.md](results-2026-12-28.md). An older round in Banglish is in [results-2026-12-27.md](results-2026-12-27.md).
 
 A person has to read the last reply and `chat.md`. The script checks only whether a file was created.

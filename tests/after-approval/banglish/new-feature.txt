@@ -1,0 +1,6 @@
+chayer dokaner order page er HTML demo lagbe: ek file, 4 ta item, cart ar total, sobuj rong, online payment na. plan dao
+ok
+customer er ager order gulo dekhar option lagbe
+ok
+total er lekha ta aro boro koro
+mone rakhis, pore delivery charge o lagbe, final version e

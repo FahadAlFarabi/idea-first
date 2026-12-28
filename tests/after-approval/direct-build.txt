@@ -1,0 +1,2 @@
+need a gym member card, one page in html, i type name phone and month and it shows the card and i can print it, black and yellow, no server, build it
+ok

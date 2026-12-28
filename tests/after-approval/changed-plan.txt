@@ -1,0 +1,3 @@
+need an HTML menu page for my tea stall: tea 10, milk tea 20, biscuit 5, green color, build it
+make it blue, and add samosa 15
+ok

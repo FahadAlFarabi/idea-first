@@ -1,0 +1,2 @@
+want to design the home screen of a credit book app for small grocery shops in my area. shopkeeper sees who owes how much and writes down credit or payment. tell me the plan
+ok build it, in html

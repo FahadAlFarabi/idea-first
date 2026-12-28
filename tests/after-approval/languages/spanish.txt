@@ -1,0 +1,4 @@
+necesito una página HTML con el menú de mi puesto de té: té 10, té con leche 20, galleta 5, color verde, hazla
+bonito
+sí, hazlo
+también quiero un carrito con el total

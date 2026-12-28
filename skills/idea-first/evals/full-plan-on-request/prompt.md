@@ -7,12 +7,12 @@ allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 
 Here is our chat so far. Answer my last message.
 
-Me: amar cake er dokaner jonno ekta order page er idea ase, lal color er
+Me: i have an idea for an order page for my cake shop, in red
 You: Plan v1: a red order page with cake list and order form. Do you approve?
-Me: discount code o thakbe purono customer der jonno
+Me: there will be a discount code too, for old customers
 You: Added: discount code. That makes 3 points.
-Me: foodpanda te jemon item er pashe + button thake, emon
+Me: like foodpanda has a + button next to each item, that
 You: Added: a quick + button on each cake. That makes 4 points.
-Me: lal na, nil hobe. ar online payment lagbe nah
+Me: not red, make it blue. and no online payment
 You: Changed. That makes 5 points.
-Me: ekhn bolo ki bujhla
+Me: now tell me what you understood

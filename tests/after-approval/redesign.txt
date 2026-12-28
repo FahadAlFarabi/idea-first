@@ -1,0 +1,2 @@
+the home page of my gym app looks AI made, fix it. file index.html
+ok

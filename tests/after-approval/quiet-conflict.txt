@@ -1,0 +1,5 @@
+i have an idea for a photo frame app, Android. i take the photos myself with the phone's main camera, the app has no camera of its own
+the shop's logo goes in the frame
+no login, no internet needed
+the app will be very simple: i press Start, the app takes the photo itself and puts the frame on
+now tell me the full plan

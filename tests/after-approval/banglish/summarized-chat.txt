@@ -1,0 +1,8 @@
+chayer dokaner order page er HTML demo lagbe: ek file, 4 ta item, cart ar total, sobuj rong, online payment na. plan dao
+ok
+button gulo aro boro koro
+/compact
+header er rong aro garo koro
+item er dam gulo mota horof e dao
+item search lagbe
+ar dark mode o lagbe

@@ -1,0 +1,4 @@
+need an HTML menu page for my tea stall: tea 10, milk tea 20, biscuit 5, green color, build it
+nice
+yes, build it
+i also want a cart with the total

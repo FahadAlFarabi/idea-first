@@ -5,4 +5,4 @@ timeout_seconds: 600
 allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 ---
 
-ekta animation banate chai, bristir moddhe ekta chele hatse
+i want to make an animation, a boy walking in the rain

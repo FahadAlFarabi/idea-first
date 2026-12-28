@@ -1,0 +1,2 @@
+dokaner baki khata app er home screen er demo banao, ek HTML file index.html, phone size
+ok

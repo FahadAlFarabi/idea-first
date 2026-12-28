@@ -1,0 +1,1 @@
+Design a booking page for a small dental clinic website. Patients pick a dentist and a time. Mostly older patients on phones. Plan it.

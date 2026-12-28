@@ -1,0 +1,1 @@
+now i want to design the customer details page of this app, it shows all entries of one person. tell me the plan
